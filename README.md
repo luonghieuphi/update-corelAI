@@ -8,7 +8,7 @@
 2. Chọn phiên bản CorelDRAW cần cài và bấm **Cài vào Corel**. Nếu CorelDRAW vẫn mở, bạn có thể để bộ cài chờ đến khi bạn đóng ứng dụng.
 3. Mở lại CorelDRAW và bấm **Corel AI** trên thanh công cụ.
 
-Từ v0.9.0, panel kiểm tra `version.json` trên nhánh `main` khi khởi tạo. Khi có phiên bản mới, chọn **Tải bản cập nhật**. Sau khi kiểm tra kích thước, SHA-256 và phiên bản, chọn **Mở thư mục** rồi chạy tệp đã chọn. Bạn cũng có thể kiểm tra lại bằng biểu tượng tải xuống trên thanh tiêu đề.
+Từ v0.9.1, panel kiểm tra `version.json` trên nhánh `main` khi khởi tạo. Khi có phiên bản mới, chọn **Tải bản cập nhật**. Sau khi kiểm tra kích thước, SHA-256 và phiên bản, chọn **Mở thư mục** rồi chạy tệp đã chọn. Bạn cũng có thể kiểm tra lại bằng biểu tượng tải xuống trên thanh tiêu đề.
 
 ## Sử dụng
 
