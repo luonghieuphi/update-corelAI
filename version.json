@@ -1,0 +1,14 @@
+{
+    "version":  "0.9.0",
+    "title":  "Corel AI 0.9.0",
+    "releaseDate":  "2026-12-29",
+    "changelog":  [
+                      "Tự kiểm tra phiên bản và xác minh bộ cài từ GitHub.",
+                      "Kích nét trên máy với 7 mô hình, hỗ trợ GPU và CPU.",
+                      "Tách lần lượt từng vùng đã khoanh, hỗ trợ dừng và tiếp tục.",
+                      "Ráp PDF, sửa chữ và chỉnh ảnh trong panel sáng hoặc tối."
+                  ],
+    "downloadUrl":  "https://github.com/luonghieuphi/update-corelAI/releases/download/v0.9.0/CorelAI-Setup.exe",
+    "sha256":  "94421b02461b84078c22595236460b2d6fecd4de99ca8f3a26557f1f1f38f737",
+    "sizeBytes":  332658688
+}
